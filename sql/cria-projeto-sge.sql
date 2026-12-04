@@ -1,10 +1,10 @@
 -- Verifica se ele existe e faz a exclusão caso existam
-DROP DATABASE IF EXISTS SGE_TESTE;
+DROP DATABASE IF EXISTS db_storage;
 
 -- Criando a base da dados e usando como principal
-CREATE DATABASE SGE_TESTE
+CREATE DATABASE db_storage
 	CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE SGE_TESTE;
+USE db_storage;
 
 SET SQL_SAFE_UPDATES = 0;
 

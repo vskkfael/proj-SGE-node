@@ -1,5 +1,5 @@
 -- JOIN para exibir os nomes dos fornecedores e categorias quando consultar os produtos existentes.
-ALTER VIEW vw_produto_situacao AS
+CREATE VIEW vw_produto_situacao AS
 	SELECT
 		p.id_produto,
 		p.id_categoria,
@@ -21,7 +21,7 @@ ALTER VIEW vw_produto_situacao AS
 		ON f.id_fornecedor = p.id_fornecedor
 	GROUP BY p.id_produto, p.id_categoria, c.nm_categoria, p.id_fornecedor, f.id_fornecedor, p.nm_produto;
     
-ALTER VIEW vw_move_produto AS
+CREATE VIEW vw_move_produto AS
     SELECT 
 		m.id_movimentacao,
 			CASE
