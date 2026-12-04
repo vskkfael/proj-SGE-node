@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SGE · Gerenciamento de Estoque</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>📦 SGE <small>Sistema de Gerenciamento de Estoque</small></h1>
+        <nav id="menu">
+            <button data-tab="produtos" class="ativo">Produtos</button>
+            <button data-tab="fornecedores">Fornecedores</button>
+            <button data-tab="categorias">Categorias</button>
+            <button data-tab="movimentacoes">Movimentações</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="barra">
+            <h2 id="titulo"></h2>
+            <div id="acoes"></div>
+        </section>
+        <div id="aviso" role="status" hidden></div>
+        <div class="tabela-wrap">
+            <table id="tabela"></table>
+        </div>
+        <p id="vazio" hidden>Nenhum registro encontrado.</p>
+    </main>
+
+    <dialog id="modal">
+        <form id="form" method="dialog">
+            <h3 id="modal-titulo"></h3>
+            <div id="campos"></div>
+            <p id="modal-erro" hidden></p>
+            <div class="botoes">
+                <button type="button" id="cancelar" class="sec">Cancelar</button>
+                <button type="submit" id="salvar">Salvar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
