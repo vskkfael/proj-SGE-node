@@ -15,7 +15,7 @@ const GROUP = 'GROUP BY p.id_produto, c.nm_categoria, f.razao_social';
 
 const comSituacao = (p) => {
   const atual = Number(p.estoqueAtual);
-  return { ...p, estoqueAtual: atual, situacao: atual <= 0 ? 'Sem estoque' : atual <= 5 ? 'Crítico' : atual < p.estoqueMin ? 'Baixo' : 'Normal' };
+  return { ...p, estoqueAtual: atual, situacao: atual <= 0 ? 'Sem estoque' : atual < p.estoqueMin ? 'Baixo' : 'Normal' };
 };
 
 const listarTodos = async () => (await db.execute(`${SELECT} ${GROUP} ORDER BY p.nm_produto`))[0].map(comSituacao);

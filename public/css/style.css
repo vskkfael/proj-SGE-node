@@ -201,11 +201,6 @@ td.acoes .del {
     color: var(--warn);
 }
 
-.Crítico {
-    background: #fee2e2;
-    color: var(--critic);
-}
-
 .Sem-estoque,
 .S {
     background: #fee2e2;
