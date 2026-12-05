@@ -4,8 +4,7 @@ Versão web da SA: **HTML + CSS + JavaScript** no front-end e **Node.js (Express
 
 ## Como rodar
 1. Crie o banco: execute `database/schema.sql` no MySQL Workbench (cria o `DB_STORAGE`).
-2. Copie `.env.example` para `.env` e ajuste usuário/senha do MySQL.
-3. No terminal, dentro da pasta:
+2. No terminal, dentro da pasta:
    ```
    npm install
    npm start
@@ -31,7 +30,7 @@ Requisitos: Node.js 18+ e MySQL 8+ (o histórico usa window function).
 ## O que mudou em relação ao Java (e por quê)
 - **Estoque atual é calculado** (entradas − saídas). No Java, `qt_estoque_min` era usado como saldo e o código
   referenciava `qt_estoque_atual` e as views `vw_produto_situacao` / `vw_move_produto`, que não existem no `.sql`.
-- `qt_estoque_min` voltou a ser o **mínimo**. Situação: *Sem estoque* (≤ 0), *Baixo* (< mínimo), *Normal*.
+- `qt_estoque_min` voltou a ser o **mínimo**. Situação: *Sem estoque* (≤ 0), *Crítico* (≤ 5), *Baixo* (< mínimo), *Normal*.
 - `TB_SGE_MOVIMENTACAO.id_usuario` aceita NULL, pois ainda não há login.
 - Excluir produto apaga também as movimentações dele (no Java o `DELETE` falharia pela chave estrangeira).
 - Saída maior que o saldo é bloqueada; as operações de estoque usam transação + `FOR UPDATE`.
