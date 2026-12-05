@@ -8,6 +8,7 @@
     --ok: #15803d;
     --warn: #b45309;
     --bad: #b91c1c;
+    --critic: #be2424;
     --bd: #e5e7eb;
 }
 
@@ -198,6 +199,11 @@ td.acoes .del {
 .Baixo {
     background: #fef3c7;
     color: var(--warn);
+}
+
+.Crítico {
+    background: #fee2e2;
+    color: var(--critic);
 }
 
 .Sem-estoque,
